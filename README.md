@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm a 21 y/o Backend & AI Developer based in Argentina 🇦🇷🧉<br>Fresh CS grad from UNICEN University, currently working at TwinSF<br>I also create content about programming and tech on different social media</p>
+<p align="left">I'm a 21 y/o Backend & AI Engineer based in Argentina 🇦🇷🧉<br>Fresh CS grad from UNICEN University, currently working at  Taligent <br>I also create content about programming and tech on different social media</p>
 
 ###
 
