@@ -1,38 +1,53 @@
-<h1 align="center">Hey there! I'm a Backend & AI Developer 👋</h1>
+<h1 align="center">Hi, I'm Roman Meclazcke 👋</h1>
+<p align="center"><strong>Backend & AI Engineer (SSR)</strong> · 22 · Argentina 🇦🇷</p>
 
-###
+I build backend systems and AI agents that use external tools, retrieve information and handle phone calls. I studied Computer Science at UNICEN and write about what I learn along the way.
+
+<p align="center">I share programming tutorials and project walkthroughs with <strong>16K+ followers</strong> across my social channels.</p>
 
 <div align="center">
   <a href="https://www.youtube.com/@romanprograma" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
   </a>
   <a href="https://x.com/romanmeclazcke_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=181818&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="X"  />
   </a>
   <a href="https://www.linkedin.com/in/roman-meclazcke/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
 </div>
 
-###
+## Developer tools
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=romanmeclazcke.romanmeclazcke&"  />
-</div>
+Together, these three tools have passed **5,000 downloads**.
 
-###
+| Tool | What it does | Downloads |
+| --- | --- | ---: |
+| [Draw.io for OpenClaw](https://clawhub.ai/romanmeclazcke/drawio) | Turns descriptions into editable architecture, database and sequence diagrams. | 4,192 |
+| [Codex Sift](https://www.npmjs.com/package/codex-sift) | Picks a model for each Codex CLI task to help manage token usage and cost. | 893 |
+| [Jevibe](https://www.npmjs.com/package/jevibe) | Switches Spotify playlists as Codex moves between tasks and states. | 298 |
 
-<h3 align="left">About Me</h3>
+<sub>December 2026 snapshot · ClawHub lifetime downloads and [npm downloads over the 12 months ending December 22](https://api.npmjs.org/downloads/point/2025-12-23:2026-12-22/codex-sift,jevibe).</sub>
 
-###
+## Blog & posts
 
-<p align="left">I'm a 21 y/o Backend & AI Engineer based in Argentina 🇦🇷🧉<br>Fresh CS grad from UNICEN University, currently working at  Taligent <br>I also create content about programming and tech on different social media</p>
+- [How I designed a system for AI agents to handle phone calls](https://romanmeclazcke.com/en/blog/agentes-llamadas-telefonicas) — What happens between a caller speaking and an agent answering.
+- [Prompt injection in LLMs and AI agents](https://romanmeclazcke.com/en/blog/prompt-injection) — How untrusted text can change an agent’s behavior.
+- [RAG vs. AI agents](https://romanmeclazcke.com/en/blog/rag-vs-agentes) — When retrieval is enough and when a task calls for an agent.
+- [What is a RAG system?](https://romanmeclazcke.com/en/blog/que-es-rag) — How to ground answers in your own documents.
 
-###
+**Short posts and videos** · [Agents vs RAG](https://x.com/romanmeclazcke_/status/2036887652964974869?s=20) · [What is a RAG?](https://www.linkedin.com/posts/roman-meclazcke_rag-ia-programacion-activity-7400269567693959168-mDFc) · [Binary Search](https://www.youtube.com/watch?v=oxnQJUJwTrk&t=76s) · [Java Specification](https://www.linkedin.com/posts/roman-meclazcke_spring-backend-java-activity-7342615667189153792-6TrI) · [Builder Pattern](https://www.linkedin.com/posts/roman-meclazcke_patronbuilder-programacion-diseaehodesoftware-ugcPost-7282025465400184832-0Fzp) · [Result Pattern](https://www.linkedin.com/posts/roman-meclazcke_pattern-result-hace-tiempo-que-vengo-activity-7236742555558703105-LNzB)
 
-<h3 align="left">🛠 I work with different languages and tools, such as:</h3>
+## More projects
 
-###
+- <a href="https://www.fitvision.online/">FitVision</a> — AI-powered smart fitting room that lets you try on clothes virtually before buying
+- <a href="https://github.com/romanmeclazcke/eatelligent">EatElligent</a> — Intelligent recipe book that suggests meals based on your preferences and available ingredients
+- <a href="https://github.com/romanmeclazcke/rag">RAG System</a> — Retrieval-Augmented Generation system for querying and interacting with custom knowledge bases
+- <a href="https://github.com/romanmeclazcke/content-creator-x">Content Creator for Codex</a> — Skill that orchestrates sub-agents for content creation 
+- <a href="https://github.com/romanmeclazcke/rfshop">RfShop</a> — Complete management system for barbershops and hair salons — appointments, clients & more
+- <a href="https://github.com/hiramgabriel1/route-provider-system">Route Provider System</a> — Route management and provider coordination system
+
+## Languages & tools
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
@@ -78,62 +93,16 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
 </div>
 
-###
-
-<h2 align="left">Projects:</h2>
-
-###
-
-<p align="left">
-  - <a href="https://www.fitvision.online/">FitVision</a> — AI-powered smart fitting room that lets you try on clothes virtually before buying<br><br>
-  - <a href="https://clawhub.ai/romanmeclazcke/drawio">Draw.io Skill for OpenClaw</a> — Custom skill integration for OpenClaw that enables diagram creation using Draw.io<br><br>
-  - <a href="https://github.com/romanmeclazcke/eatelligent">EatElligent</a> — Intelligent recipe book that suggests meals based on your preferences and available ingredients<br><br>
-  - <a href="https://github.com/romanmeclazcke/rag">RAG System</a> — Retrieval-Augmented Generation system for querying and interacting with custom knowledge bases<br><br>
-  - <a href="https://github.com/romanmeclazcke/content-creator-x"> Skill for Codex </a> — Skill that orchestrates sub-agents for content creation <br><br>
-  - <a href="https://github.com/romanmeclazcke/rfshop">RfShop</a> — Complete management system for barbershops and hair salons — appointments, clients & more<br><br>
-  - <a href="https://github.com/hiramgabriel1/route-provider-system">Route Provider System</a> — Route management and provider coordination system
-</p>
-
-###
-
-
-###
-
-
-<h2 align="left">Blog & Posts</h2>
-
-###
-
-<p align="left">
-  - <a href="https://x.com/romanmeclazcke_/status/2036887652964974869?s=20">Agents vs RAG </a>
-  <br><br>
-  - <a href="https://www.linkedin.com/posts/roman-meclazcke_rag-ia-programacion-activity-7400269567693959168-mDFc?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEIoGmcBTqDijDbrJvdtx0MP3I3j3nE9J0g">What is a RAG?</a><br><br>
-  - <a href="https://www.youtube.com/watch?v=oxnQJUJwTrk&t=76s">Binary Search</a><br><br>
-  - <a href="https://www.linkedin.com/posts/roman-meclazcke_spring-backend-java-activity-7342615667189153792-6TrI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEIoGmcBTqDijDbrJvdtx0MP3I3j3nE9J0g">Java Specification</a><br><br>
-  - <a href="https://www.linkedin.com/posts/roman-meclazcke_patronbuilder-programacion-diseaehodesoftware-ugcPost-7282025465400184832-0Fzp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEIoGmcBTqDijDbrJvdtx0MP3I3j3nE9J0g">Builder Pattern</a><br><br>
-  - <a href="https://www.linkedin.com/posts/roman-meclazcke_pattern-result-hace-tiempo-que-vengo-activity-7236742555558703105-LNzB?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEIoGmcBTqDijDbrJvdtx0MP3I3j3nE9J0g">Result Pattern</a>
-</p>
-
-
-</p>
-
-###
-
-<h3 align="left">🔥 My Stats:</h3>
-
-###
+## GitHub activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=romanmeclazcke&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
 </div>
 
-###
+
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=romanmeclazcke&radius=50&area=false&theme=github-dark-dimmed&hide_border=true&hide_title=false" width="100%" alt="activity-graph graph" />
 </div>
 
-
-
-
-###
+<p align="center"><img src="https://visitor-badge.laobi.icu/badge?page_id=romanmeclazcke.romanmeclazcke" alt="Profile visits" /></p>
