@@ -49,49 +49,73 @@ Together, these three tools have passed **5,000 downloads**.
 
 ## Languages & tools
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" height="40" alt="sequelize logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="40" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-</div>
+**AI & voice**
+
+<p>
+  <img src="assets/stack/langgraph.png" height="36" alt="LangGraph" />
+  <img src="assets/stack/langchain.png" height="36" alt="LangChain" />
+  <img src="assets/stack/openai.png" height="36" alt="OpenAI" />
+  <img src="assets/stack/twilio.png" height="36" alt="Twilio" />
+</p>
+
+**Languages**
+
+<p>
+  <img src="assets/stack/python.png" height="36" alt="Python" />
+  <img src="assets/stack/typescript.png" height="36" alt="TypeScript" />
+  <img src="assets/stack/javascript.png" height="36" alt="JavaScript" />
+  <img src="assets/stack/java.png" height="36" alt="Java" />
+  <img src="assets/stack/php.png" height="36" alt="PHP" />
+</p>
+
+**Backend & APIs**
+
+<p>
+  <img src="assets/stack/fastapi.png" height="36" alt="FastAPI" />
+  <img src="assets/stack/nestjs.png" height="36" alt="NestJS" />
+  <img src="assets/stack/spring.png" height="36" alt="Spring" />
+  <img src="assets/stack/django.png" height="36" alt="Django" />
+  <img src="assets/stack/express.png" height="36" alt="Express" />
+  <img src="assets/stack/graphql.png" height="36" alt="GraphQL" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="assets/stack/nextjs.png" height="36" alt="Next.js" />
+  <img src="assets/stack/react.png" height="36" alt="React" />
+  <img src="assets/stack/angular.png" height="36" alt="Angular" />
+</p>
+
+**Data & messaging**
+
+<p>
+  <img src="assets/stack/postgresql.png" height="36" alt="PostgreSQL" />
+  <img src="assets/stack/cosmosdb.png" height="36" alt="Cosmos DB" />
+  <img src="assets/stack/mongodb.png" height="36" alt="MongoDB" />
+  <img src="assets/stack/mysql.png" height="36" alt="MySQL" />
+  <img src="assets/stack/sqlite.png" height="36" alt="SQLite" />
+  <img src="assets/stack/apachekafka.png" height="36" alt="Kafka" />
+</p>
+
+**ORMs**
+
+<p>
+  <img src="assets/stack/typeorm.png" height="36" alt="TypeORM" />
+  <img src="assets/stack/sequelize.png" height="36" alt="Sequelize" />
+</p>
+
+**Cloud & delivery**
+
+<p>
+  <img src="assets/stack/azure.png" height="36" alt="Azure" />
+  <img src="assets/stack/azuredevops.png" height="36" alt="Azure DevOps" />
+  <img src="assets/stack/docker.png" height="36" alt="Docker" />
+  <img src="assets/stack/amazonwebservices.png" height="36" alt="AWS" />
+  <img src="assets/stack/githubactions.png" height="36" alt="GitHub Actions" />
+  <img src="assets/stack/vercel.png" height="36" alt="Vercel" />
+  <img src="assets/stack/apache.png" height="36" alt="Apache" />
+</p>
 
 ## GitHub activity
 
